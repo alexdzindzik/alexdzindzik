@@ -23,6 +23,8 @@
 
 ---
 
+<a id="about-me"></a>
+
 ## <img src="https://flagcdn.com/w40/us.png" width="32" alt="US flag"> About Me
 
 I work in **IT Infrastructure & NOC operations** and build **systems automation, network/Windows diagnostic tools, low-level fixes, and desktop utilities** using **Rust, C, C++, Python, and PowerShell**.
@@ -30,6 +32,8 @@ I work in **IT Infrastructure & NOC operations** and build **systems automation,
 - **Infrastructure & Windows Automation:** Practical diagnostic and administrative tools that turn repetitive troubleshooting, network validation, and Windows service management into fast, reliable workflows.
 - **Systems & Game Preservation:** Non-invasive drop-in DLL proxies (`dinput.dll` / `dinput8.dll` / `version.dll`), AoB/IAT hooking, framerate & physics patches, widescreen/HUD fixes, and Direct3D 9 / OpenGL rendering enhancements for classic PC games on Windows 10/11.
 - **Native Desktop Utilities:** Fast native applications built with operational safety in mind (visual Dry-Run, automatic backups, and 1-click Rollback) and clean UX.
+
+<a id="sobre-mim"></a>
 
 ## <img src="https://flagcdn.com/w40/br.png" width="32" alt="Brazil flag"> Sobre Mim
 
@@ -40,6 +44,8 @@ Atuo em **Infraestrutura de TI e NOC** e desenvolvo **automações de sistemas, 
 - **Utilitários Desktop Nativos:** Aplicativos nativos rápidos desenvolvidos com foco em segurança operacional (prévia visual *Dry-Run*, backup automático e *Rollback* em 1 clique) e boa experiência de uso.
 
 ---
+
+<a id="featured-projects--projetos-em-destaque"></a>
 
 ## <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f680.png" width="26" height="26" alt="rocket"> Featured Projects / Projetos em Destaque
 
@@ -55,6 +61,8 @@ Atuo em **Infraestrutura de TI e NOC** e desenvolvo **automações de sistemas, 
 | [**SteamArt-Forge**](https://github.com/alexdzindzik/SteamArt-Forge) | `Windows` `SteamGridDB` | [![Release](https://img.shields.io/github/v/release/alexdzindzik/SteamArt-Forge?style=flat-square&label=v)](https://github.com/alexdzindzik/SteamArt-Forge/releases/latest) | **EN:** Windows desktop app that audits Steam libraries and fixes missing or blurry covers via SteamGridDB with Dry-Run, backup & 1-click Rollback.<br>**PT:** App desktop para auditar bibliotecas Steam e corrigir capas ausentes/borradas via SteamGridDB com Dry-Run e Rollback. |
 
 ---
+
+<a id="technical-skills--competências-técnicas"></a>
 
 ## <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f6e0.png" width="26" height="26" alt="tools"> Technical Skills / Competências Técnicas
 
