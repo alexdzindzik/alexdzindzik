@@ -5,7 +5,10 @@
 **IT Infrastructure & NOC Analyst · Systems & Automation (Rust / C / C++ / Python)**  
 *Analista de Infraestrutura & NOC · Sistemas & Automação (Rust / C / C++ / Python)*
 
+📍 Maringá, Paraná, Brazil · 🎮 Steam: **Night** · ▶️ YouTube: **Night (@AlexDzindzik)**
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alessandro-dzindzik/)
+[![Steam](https://img.shields.io/badge/Steam-Night-171a21?style=flat-square&logo=steam&logoColor=white)](https://steamcommunity.com/id/AlexDzindzik/) [![YouTube](https://img.shields.io/badge/YouTube-Night%20%40AlexDzindzik-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@AlexDzindzik)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
@@ -42,6 +45,7 @@ Atuo em **Infraestrutura de TI e NOC** e desenvolvo **automações de sistemas, 
 
 | Project / Projeto | Stack | Release | Description / Descrição |
 | :--- | :--- | :---: | :--- |
+| [**SR2Fix**](https://github.com/alexdzindzik/SR2Fix) | `C++` `D3D9` `dinput8` | [![Release](https://img.shields.io/github/v/release/alexdzindzik/SR2Fix?style=flat-square&label=v)](https://github.com/alexdzindzik/SR2Fix/releases/latest) | **EN:** From-scratch Saints Row 2 PC fix: frame pacing, clock-bug fix, borderless, Xbox icons, in-game panel.<br>**PT:** Fix feito do zero para Saints Row 2: pacing, correção do relógio, borderless, ícones Xbox e painel no jogo. |
 | [**ferramenta-impressoras**](https://github.com/alexdzindzik/ferramenta-impressoras) | `PowerShell` `WinForms` `IPP` | [![Release](https://img.shields.io/github/v/release/alexdzindzik/ferramenta-impressoras?style=flat-square&label=v)](https://github.com/alexdzindzik/ferramenta-impressoras/releases/latest) | **EN:** Windows administration utility for automated printer IP discovery, spooler reset, ghost driver cleanup, and IPP provisioning.<br>**PT:** Utilitário de administração Windows para descoberta automatizada de IP, reset de spooler, remoção de drivers fantasmas e provisionamento IPP. |
 | [**CondemnedFix**](https://github.com/alexdzindzik/CondemnedFix) | `C++` `D3D9` `dinput8` | [![Release](https://img.shields.io/github/v/release/alexdzindzik/CondemnedFix?style=flat-square&label=v)](https://github.com/alexdzindzik/CondemnedFix/releases/latest) | **EN:** Non-destructive `dinput8.dll` wrapper for *Condemned: Criminal Origins* (Steam): DirectInput HID FPS fix, 60 FPS limiter, safe Alt+Tab Borderless, native Hor+ widescreen, MSAA/AF & portable saves.<br>**PT:** Wrapper `dinput8.dll` não invasivo em C++ para *Condemned: Criminal Origins* no Windows 10/11 com correção de FPS no DirectInput, Borderless, widescreen Hor+ e MSAA. |
 | [**Age2HDFix**](https://github.com/alexdzindzik/Age2HDFix) | `C++` `D3D9` `version.dll` | [![Release](https://img.shields.io/github/v/release/alexdzindzik/Age2HDFix?style=flat-square&label=v)](https://github.com/alexdzindzik/Age2HDFix/releases/latest) | **EN:** Non-destructive `version.dll` wrapper for *Age of Empires II: HD* (Steam): native 1440p/4K HUD scaling, embedded `ps_2_0` SharpCAS/SharpBilinear/Point D3D9 shaders, and live hotkeys.<br>**PT:** Wrapper `version.dll` em C++ para *Age of Empires II: HD* com escalonamento nativo de HUD em 1440p/4K, shaders D3D9 `SharpCAS` e atalhos ao vivo. |
@@ -58,3 +62,5 @@ Atuo em **Infraestrutura de TI e NOC** e desenvolvo **automações de sistemas, 
 - **Languages / Linguagens:** Rust, C, C++, Python, PowerShell, Batch / Shell
 - **Systems & Low-Level / Sistemas & Baixo Nível:** Win32 API, DLL Proxying (`dinput.dll`, `dinput8.dll`, `version.dll`), Reverse Engineering, AoB/IAT Hooking, Memory Patching, Direct3D 9 (D3D9 / `ps_2_0` Shaders), OpenGL
 - **Desktop & Automation / Desktop & Automação:** `egui` / `eframe`, PowerShell WinForms, CMake, GitHub Actions, REST APIs, Windows Registry / Service Administration
+
+<!-- Suggested topics for SR2Fix repo: saints-row-2, game-fix, dinput8, directx9, widescreen, pc-gaming, game-preservation -->
