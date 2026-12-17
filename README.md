@@ -5,7 +5,7 @@
 **IT Infrastructure & NOC Analyst · Systems & Automation (Rust / C / C++ / Python)**  
 *Analista de Infraestrutura & NOC · Sistemas & Automação (Rust / C / C++ / Python)*
 
-📍 Maringá, Paraná, Brazil · 🎮 Steam: **Night** · ▶️ YouTube: **Night (@AlexDzindzik)**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f4cd.png" width="18" height="18" alt="location"> Maringá, Paraná, Brazil · <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f3ae.png" width="18" height="18" alt="Steam"> Steam: **Night** · <img src="https://github.githubassets.com/images/icons/emoji/unicode/25b6.png" width="18" height="18" alt="YouTube"> YouTube: **Night (@AlexDzindzik)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alessandro-dzindzik/)
 [![Steam](https://img.shields.io/badge/Steam-Night-171a21?style=flat-square&logo=steam&logoColor=white)](https://steamcommunity.com/id/AlexDzindzik/) [![YouTube](https://img.shields.io/badge/YouTube-Night%20%40AlexDzindzik-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@AlexDzindzik)
@@ -17,13 +17,13 @@
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
 ![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white)
 
-[English](#-about-me) · [Português (BR)](#-sobre-mim) · [Projects / Projetos](#-featured-projects--projetos-em-destaque) · [Tech Stack](#-technical-skills--competências-técnicas)
+[<img src="https://flagcdn.com/w20/us.png" width="20" alt="US flag"> English](#about-me) · [<img src="https://flagcdn.com/w20/br.png" width="20" alt="Brazil flag"> Português (BR)](#sobre-mim) · [Projects / Projetos](#featured-projects--projetos-em-destaque) · [Tech Stack](#technical-skills--competências-técnicas)
 
 </div>
 
 ---
 
-## 🇺🇸 About Me
+## <img src="https://flagcdn.com/w40/us.png" width="32" alt="US flag"> About Me
 
 I work in **IT Infrastructure & NOC operations** and build **systems automation, network/Windows diagnostic tools, low-level fixes, and desktop utilities** using **Rust, C, C++, Python, and PowerShell**.
 
@@ -31,7 +31,7 @@ I work in **IT Infrastructure & NOC operations** and build **systems automation,
 - **Systems & Game Preservation:** Non-invasive drop-in DLL proxies (`dinput.dll` / `dinput8.dll` / `version.dll`), AoB/IAT hooking, framerate & physics patches, widescreen/HUD fixes, and Direct3D 9 / OpenGL rendering enhancements for classic PC games on Windows 10/11.
 - **Native Desktop Utilities:** Fast native applications built with operational safety in mind (visual Dry-Run, automatic backups, and 1-click Rollback) and clean UX.
 
-## 🇧🇷 Sobre Mim
+## <img src="https://flagcdn.com/w40/br.png" width="32" alt="Brazil flag"> Sobre Mim
 
 Atuo em **Infraestrutura de TI e NOC** e desenvolvo **automações de sistemas, ferramentas de diagnóstico de rede/Windows, correções de baixo nível e utilitários desktop** utilizando **Rust, C, C++, Python e PowerShell**.
 
@@ -41,7 +41,7 @@ Atuo em **Infraestrutura de TI e NOC** e desenvolvo **automações de sistemas, 
 
 ---
 
-## 🚀 Featured Projects / Projetos em Destaque
+## <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f680.png" width="26" height="26" alt="rocket"> Featured Projects / Projetos em Destaque
 
 | Project / Projeto | Stack | Release | Description / Descrição |
 | :--- | :--- | :---: | :--- |
@@ -56,7 +56,7 @@ Atuo em **Infraestrutura de TI e NOC** e desenvolvo **automações de sistemas, 
 
 ---
 
-## 🛠️ Technical Skills / Competências Técnicas
+## <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f6e0.png" width="26" height="26" alt="tools"> Technical Skills / Competências Técnicas
 
 - **Infrastructure & Observability / Infraestrutura & Observabilidade:** Dynatrace, Grafana, Zabbix, TCP/IP & DNS Diagnostics, VLANs, Windows/Linux Administration
 - **Languages / Linguagens:** Rust, C, C++, Python, PowerShell, Batch / Shell
